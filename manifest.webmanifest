@@ -1,6 +1,6 @@
 {
   "name": "Origen Despensa - Inventario",
-  "short_name": "Origen Despensa - Inventario",
+  "short_name": "Inventario",
   "start_url": "/Inventario/",
   "scope": "/Inventario/",
   "display": "standalone",
