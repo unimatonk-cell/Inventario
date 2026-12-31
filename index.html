@@ -119,8 +119,8 @@ const PRODUCT_CATALOG = [
 ];
 const FRASCO_CATALOG=[
   ['C-2450','Chutney mediano / Tomatitos medianos'],
-  ['C-1737','Cebollas'],
-  ['C-2464','Hummus mediano / Chimichurri mediano / Cebollas Pequeñas / Muhammara'],
+  ['C-1737','Cebollas grandes'],
+  ['C-2464','Hummus mediano / Chimichurri mediano / Cebollas pequeñas / Muhammara'],
   ['C-1468','Hummus grande / Chimichurri grande / Salsa Navideña']
 ].map(([code,uses])=>({id:'frasco_'+code.toLowerCase().replace('-',''),recordType:'catalog',category:'frascos',name:code,uses,unit:'unidades'}));
 const frascoUses=x=>FRASCO_CATALOG.find(f=>f.id===x.id||f.id===x.catalogId)?.uses||'';
