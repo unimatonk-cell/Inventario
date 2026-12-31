@@ -1,0 +1,11 @@
+{
+  "name": "Inventario",
+  "short_name": "Inventario",
+  "start_url": "/Inventario/",
+  "scope": "/Inventario/",
+  "display": "standalone",
+  "background_color": "#46644F",
+  "theme_color": "#46644F",
+  "prefer_related_applications": false,
+  "icons": []
+}
