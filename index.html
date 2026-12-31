@@ -121,7 +121,7 @@ const FRASCO_CATALOG=[
   ['C-2450','Chutney mediano / Tomatitos pequeños'],
   ['C-1737','Cebollas'],
   ['C-2464','Hummus mediano / Chimichurri mediano / Muhammara'],
-  ['C-7777','Hummus grande / Chimichurri grande / Salsa Navideña']
+  ['C-1468','Hummus grande / Chimichurri grande / Salsa Navideña']
 ].map(([code,uses])=>({id:'frasco_'+code.toLowerCase().replace('-',''),recordType:'catalog',category:'frascos',name:code,uses,unit:'unidades'}));
 const frascoUses=x=>FRASCO_CATALOG.find(f=>f.id===x.id||f.id===x.catalogId)?.uses||'';
 function normalizeName(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim()}
